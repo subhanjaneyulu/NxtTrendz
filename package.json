@@ -2,7 +2,7 @@
   "name": "nxt-trendz-cart-features",
   "private": true,
   "version": "1.0.0",
-  "homepage": "/development"
+  "homepage": "/development",
   "engines": {
     "node": "^10.13 || 12 || 14 || 15",
     "npm": ">=6"
